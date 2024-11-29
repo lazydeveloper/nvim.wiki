@@ -1,2 +1,6 @@
 
 `:Neotree` opens the neotree
+
+|     |     |
+| --- | --- |
+|     |     |
