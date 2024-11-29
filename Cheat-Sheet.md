@@ -1,0 +1,2 @@
+
+`:Neotree` opens the neotree
